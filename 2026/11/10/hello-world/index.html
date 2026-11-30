@@ -118,7 +118,7 @@
         return promise
       },
       addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!false && key.startsWith('pjax')) return
+        if (!true && key.startsWith('pjax')) return
         const globalFn = parent.globalFn || {}
         globalFn[key] = globalFn[key] || {}
         globalFn[key][name || Object.keys(globalFn[key]).length] = fn
@@ -206,7 +206,36 @@
   isHighlightShrink: false,
   isToc: true,
   pageType: 'post'
-}</script><link rel="stylesheet" href="/css/banner.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-list"></i><span> 文章</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">XI</span></a><a class="nav-page-title" href="/"><span class="site-name">Hello World 第一篇博客</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-list"></i><span> 文章</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">Hello World 第一篇博客</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-11-09T16:00:00.000Z" title="发表于 2026-11-10 00:00:00">2026-11-10</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-29T15:01:48.064Z" title="更新于 2026-11-29 23:01:48">2026-11-29</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">856</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h3 id="关于起因"><a href="#关于起因" class="headerlink" title="关于起因"></a>关于起因</h3><p>其实很早之前就听说过”<em>博客</em>“这一名词，以为这是一个我难以触及的领域——“这是什么””我能做吗” “我还小算了算了”。直到暑假看到同学 <a target="_blank" rel="noopener" href="https://miizhu.github.io/">恐龙</a> 的个人博客，才发现我好像已经到了这个无所不能无所不往的年纪。于是在安顿好新学期的事物后，我开始尝试搭建属于我的个人博客。</p>
+}</script><link rel="stylesheet" href="/css/banner.css"><style>
+#hg-music { position: fixed; left: 20px; bottom: 24px; z-index: 1001; }
+#hg-music-toggle { width: 52px; height: 52px; border: none; border-radius: 50%; background: #49b1f5; color: #fff; font-size: 20px; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .18); transition: transform .25s, background .25s; }
+#hg-music-toggle:hover { transform: scale(1.06); background: #3a9ad9; }
+#hg-music-toggle i { display: inline-block; animation: hg-music-spin 6s linear infinite; }
+@keyframes hg-music-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { #hg-music-toggle i { animation: none; } }
+#hg-music-panel { display: none; position: absolute; left: 0; bottom: 64px; width: 340px; height: 480px; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 28px rgba(0, 0, 0, .22); flex-direction: column; }
+#hg-music.open #hg-music-panel { display: flex; }
+.hg-mp-head { padding: 14px 16px 10px; border-bottom: 1px solid #f2f2f2; }
+.hg-mp-now { font-size: 15px; font-weight: 600; color: #222; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hg-mp-artist { font-size: 12px; color: #999; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hg-mp-bar { display: flex; align-items: center; gap: 10px; padding: 10px 16px 8px; border-bottom: 1px solid #f2f2f2; }
+.hg-mp-bar button { background: none; border: none; color: #555; font-size: 16px; cursor: pointer; padding: 4px; line-height: 1; }
+.hg-mp-bar button:hover { color: #49b1f5; }
+#hg-mp-play { font-size: 20px !important; color: #49b1f5 !important; }
+#hg-mp-progress { flex: 1; min-width: 0; -webkit-appearance: none; appearance: none; height: 4px; border-radius: 2px; background: #e6e6e6; outline: none; cursor: pointer; }
+#hg-mp-progress::-webkit-slider-thumb { -webkit-appearance: none; width: 11px; height: 11px; border-radius: 50%; background: #49b1f5; }
+.hg-mp-time { font-size: 11px; color: #aaa; min-width: 34px; text-align: center; }
+.hg-mp-list { flex: 1; overflow-y: auto; padding: 4px 0 8px; }
+.hg-mp-item { display: flex; align-items: center; padding: 8px 16px; font-size: 13px; color: #444; cursor: pointer; }
+.hg-mp-item:hover { background: #f6f9fc; }
+.hg-mp-item.active { color: #49b1f5; font-weight: 600; background: #eef7fe; }
+.hg-idx { width: 24px; color: #bbb; font-size: 12px; flex-shrink: 0; }
+.hg-mp-item.active .hg-idx { color: #49b1f5; }
+.hg-title { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hg-tag { font-size: 10px; color: #fff; background: #f5a623; border-radius: 4px; padding: 1px 4px; margin-left: 6px; flex-shrink: 0; }
+@media (max-width: 768px) { #hg-music { left: 12px; bottom: 16px; } #hg-music-panel { width: 300px; } }
+</style>
+<meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-list"></i><span> 文章</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">XI</span></a><a class="nav-page-title" href="/"><span class="site-name">Hello World 第一篇博客</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-list"></i><span> 文章</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">Hello World 第一篇博客</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-11-09T16:00:00.000Z" title="发表于 2026-11-10 00:00:00">2026-11-10</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-29T15:01:48.064Z" title="更新于 2026-11-29 23:01:48">2026-11-29</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">856</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h3 id="关于起因"><a href="#关于起因" class="headerlink" title="关于起因"></a>关于起因</h3><p>其实很早之前就听说过”<em>博客</em>“这一名词，以为这是一个我难以触及的领域——“这是什么””我能做吗” “我还小算了算了”。直到暑假看到同学 <a target="_blank" rel="noopener" href="https://miizhu.github.io/">恐龙</a> 的个人博客，才发现我好像已经到了这个无所不能无所不往的年纪。于是在安顿好新学期的事物后，我开始尝试搭建属于我的个人博客。</p>
 <h3 id="一些想法"><a href="#一些想法" class="headerlink" title="一些想法"></a>一些想法</h3><p>对于这个博客，说实话我并不似其他人有自己明确的规划和目标用途，出其量是为了好玩以及搭建成功的成就感（就和给自己的 <a target="_blank" rel="noopener" href="https://qqshow.qq.com/">QQ秀</a> 换装扮一样）。或许以后我会找到它更深层的用途，但目前，我更倾向于将自己的一些随笔和文章发布出来。</p>
 <p><strong>那为什么好端端不用手机app的工具分享而要费尽心思去搭建一个无人问津的博客呢？</strong></p>
 <blockquote>
@@ -233,4 +262,197 @@
 </blockquote>
 <h3 id="最后"><a href="#最后" class="headerlink" title="最后"></a>最后</h3><p>两天时间内成功搭建一个属于自己的博客无非是让人欣喜的。但同时也有很多不足，对于界面的一些美工和主题还需要再优化。后续我会慢慢完善的！现已将我的一篇随笔发布在另一篇文章，大家可以去看看。后面还会更新更多。<br>那么本篇文章就到这里。</p>
 <p>明天见，<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/38027531">祝我好运！</a></p>
-</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://chenxi0628cx.github.io">XI</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://chenxi0628cx.github.io/2026/11/10/hello-world/">https://chenxi0628cx.github.io/2026/11/10/hello-world/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://chenxi0628cx.github.io" target="_blank">XI</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E5%BC%80%E7%AF%87/">开篇</a><a class="post-meta__tags" href="/tags/%E5%BB%BA%E7%AB%99%E8%AE%B0%E5%BD%95/">建站记录</a></div><div class="post-share"><div class="social-share" data-image="/img/avatar.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/11/10/memory-and-impression/" title="记忆与印象"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">记忆与印象</div></div><div class="info-2"><div class="info-item-1">前言  人是怎么来的？没人知道，是否正如某位先哲所说”生命的开端最为玄妙，好没影的忽然你就进入了一种情况，一种情况引出另一种情况，顺理成章天衣无缝，一来二去便连接出一个现实世界。”你不知道，我也不知道。只晓得突然有一天迷迷糊糊地在脑中闪过几个片段，接着现实便在我眼前展开了，那些迷迷糊糊的片段自然便成了记忆。   而对于记忆，没人知道它是怎样一种物质，是怎样一种存在，它就像散落在空中的无数多个泡泡，谁捕捉到了就是谁说了算，谁捕捉到了就是谁的记忆。也许我偶然捕捉到了你的泡泡，于是你的视角便成了我的视角，你的记忆便成为我的记忆。   我永远都能看见那条小街，看见一个孩子不知疲倦地奔跑，身边的木棉或桃花拂过他的身体，留下一阵令人沉醉的香气……此时不知哪一片花瓣在眼前舞过，世界于是暗了下，但刹那间又是无线的光明。这时世界更具体了——身边的栏杆、房屋正迅速缩减成一道道残影，一朵又一朵芳香在我身上留下痕迹又转瞬凋零，风声夹杂着鸽哨声在耳边清晰了，又模糊了……这是件神奇的事，我既在奔跑，又看见我在奔跑。   记忆正是如此。你无法确定那个泡泡究竟是你的记忆还是我的记忆，那就从我记忆中的你开始说起吧...</div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">XI</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">Welcome everyone！欢迎来到我的个人博客💐</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%B3%E4%BA%8E%E8%B5%B7%E5%9B%A0"><span class="toc-number">1.</span> <span class="toc-text">关于起因</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E4%BA%9B%E6%83%B3%E6%B3%95"><span class="toc-number">2.</span> <span class="toc-text">一些想法</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%90%AD%E5%BB%BA%E8%BF%87%E7%A8%8B"><span class="toc-number">3.</span> <span class="toc-text">搭建过程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%80%E5%90%8E"><span class="toc-number">4.</span> <span class="toc-text">最后</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/29/my-junior-high-school/" title="我的初中">我的初中</a><time datetime="2026-11-29T14:50:00.000Z" title="发表于 2026-11-29 22:50:00">2026-11-29</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/10/memory-and-impression/" title="记忆与印象">记忆与印象</a><time datetime="2026-11-10T13:00:00.000Z" title="发表于 2026-11-10 21:00:00">2026-11-10</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/10/hello-world/" title="Hello World 第一篇博客">Hello World 第一篇博客</a><time datetime="2026-11-09T16:00:00.000Z" title="发表于 2026-11-10 00:00:00">2026-11-10</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By XI</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.2</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.2"></script><script src="/js/main.js?v=5.7.2"></script><div class="js-pjax"></div><canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://chenxi0628cx.github.io">XI</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://chenxi0628cx.github.io/2026/11/10/hello-world/">https://chenxi0628cx.github.io/2026/11/10/hello-world/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://chenxi0628cx.github.io" target="_blank">XI</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E5%BC%80%E7%AF%87/">开篇</a><a class="post-meta__tags" href="/tags/%E5%BB%BA%E7%AB%99%E8%AE%B0%E5%BD%95/">建站记录</a></div><div class="post-share"><div class="social-share" data-image="/img/avatar.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/11/10/memory-and-impression/" title="记忆与印象"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">记忆与印象</div></div><div class="info-2"><div class="info-item-1">前言  人是怎么来的？没人知道，是否正如某位先哲所说”生命的开端最为玄妙，好没影的忽然你就进入了一种情况，一种情况引出另一种情况，顺理成章天衣无缝，一来二去便连接出一个现实世界。”你不知道，我也不知道。只晓得突然有一天迷迷糊糊地在脑中闪过几个片段，接着现实便在我眼前展开了，那些迷迷糊糊的片段自然便成了记忆。   而对于记忆，没人知道它是怎样一种物质，是怎样一种存在，它就像散落在空中的无数多个泡泡，谁捕捉到了就是谁说了算，谁捕捉到了就是谁的记忆。也许我偶然捕捉到了你的泡泡，于是你的视角便成了我的视角，你的记忆便成为我的记忆。   我永远都能看见那条小街，看见一个孩子不知疲倦地奔跑，身边的木棉或桃花拂过他的身体，留下一阵令人沉醉的香气……此时不知哪一片花瓣在眼前舞过，世界于是暗了下，但刹那间又是无线的光明。这时世界更具体了——身边的栏杆、房屋正迅速缩减成一道道残影，一朵又一朵芳香在我身上留下痕迹又转瞬凋零，风声夹杂着鸽哨声在耳边清晰了，又模糊了……这是件神奇的事，我既在奔跑，又看见我在奔跑。   记忆正是如此。你无法确定那个泡泡究竟是你的记忆还是我的记忆，那就从我记忆中的你开始说起吧...</div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">XI</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">Welcome everyone！欢迎来到我的个人博客💐</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%B3%E4%BA%8E%E8%B5%B7%E5%9B%A0"><span class="toc-number">1.</span> <span class="toc-text">关于起因</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E4%BA%9B%E6%83%B3%E6%B3%95"><span class="toc-number">2.</span> <span class="toc-text">一些想法</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%90%AD%E5%BB%BA%E8%BF%87%E7%A8%8B"><span class="toc-number">3.</span> <span class="toc-text">搭建过程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%80%E5%90%8E"><span class="toc-number">4.</span> <span class="toc-text">最后</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/29/my-junior-high-school/" title="我的初中">我的初中</a><time datetime="2026-11-29T14:50:00.000Z" title="发表于 2026-11-29 22:50:00">2026-11-29</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/10/memory-and-impression/" title="记忆与印象">记忆与印象</a><time datetime="2026-11-10T13:00:00.000Z" title="发表于 2026-11-10 21:00:00">2026-11-10</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/10/hello-world/" title="Hello World 第一篇博客">Hello World 第一篇博客</a><time datetime="2026-11-09T16:00:00.000Z" title="发表于 2026-11-10 00:00:00">2026-11-10</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By XI</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.2</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.2"></script><script src="/js/main.js?v=5.7.2"></script><div class="js-pjax"></div><div id="hg-music">
+  <div id="hg-music-panel">
+    <div class="hg-mp-head">
+      <div class="hg-mp-now" id="hg-mp-now">Merry Christmas Mr. Lawrence</div>
+      <div class="hg-mp-artist" id="hg-mp-artist">坂本龍一</div>
+    </div>
+    <div class="hg-mp-bar">
+      <button id="hg-mp-prev" type="button" title="上一首"><i class="fas fa-backward"></i></button>
+      <button id="hg-mp-play" type="button" title="播放/暂停"><i class="fas fa-play"></i></button>
+      <button id="hg-mp-next" type="button" title="下一首"><i class="fas fa-forward"></i></button>
+      <input id="hg-mp-progress" type="range" min="0" max="1000" value="0">
+      <span class="hg-mp-time" id="hg-mp-time">0:00</span>
+    </div>
+    <div class="hg-mp-list" id="hg-mp-list"></div>
+  </div>
+  <button id="hg-music-toggle" type="button" title="播放音乐" aria-label="播放音乐">
+    <i class="fas fa-music"></i>
+  </button>
+  <audio id="hg-audio" preload="none"></audio>
+</div>
+<script>
+(function () {
+  var SONGS = [
+    { id: 4899152,    name: 'Merry Christmas Mr. Lawrence', artist: '坂本龍一' },
+    { id: 1922888354, name: '苦茶子', artist: 'Starling8' },
+    { id: 2125790119, name: '黄昏之时（钢琴曲）', artist: 'SER' },
+    { id: 1959009137, name: '未闻花名（钢琴曲纯音乐）', artist: 'nengcd' },
+    { id: 3448545613, name: 'LaLaLand（爱乐之城钢琴）', artist: '安苒ANRAN' },
+    { id: 2720589971, name: 'Running Up That Hill（氛围版）', artist: '路' },
+    { id: 139774,     name: 'The truth that you leave', artist: 'Pianoboy高至豪' },
+    { id: 1327620611, name: 'River Flows In You(纯钢琴)', artist: '愚人幽篁里' },
+    { id: 20110049,   name: 'River Flows In You', artist: 'Martin Ermen', vip: true },
+    { id: 2038191895, name: '诀别书', artist: '邓垚' }
+  ];
+  var BASE = 'https://music.163.com/song/media/outer/url?id=';
+  var box = document.getElementById('hg-music');
+  var btn = document.getElementById('hg-music-toggle');
+  var audio = document.getElementById('hg-audio');
+  var listEl = document.getElementById('hg-mp-list');
+  var nowEl = document.getElementById('hg-mp-now');
+  var artistEl = document.getElementById('hg-mp-artist');
+  var playBtn = document.getElementById('hg-mp-play');
+  var prevBtn = document.getElementById('hg-mp-prev');
+  var nextBtn = document.getElementById('hg-mp-next');
+  var prog = document.getElementById('hg-mp-progress');
+  var timeEl = document.getElementById('hg-mp-time');
+  if (!box || !btn || !audio || !listEl) return;
+
+  var idx = 0, playing = false, unlocking = false;
+
+  function fmt(s) {
+    if (!isFinite(s) || s < 0) s = 0;
+    var m = Math.floor(s / 60), x = Math.floor(s % 60);
+    return m + ':' + (x < 10 ? '0' : '') + x;
+  }
+  function setPlaying(v) {
+    playing = v;
+    playBtn.innerHTML = v ? '<i class="fas fa-pause"></i>' : '<i class="fas fa-play"></i>';
+  }
+  function renderList() {
+    listEl.innerHTML = '';
+    SONGS.forEach(function (s, i) {
+      var d = document.createElement('div');
+      d.className = 'hg-mp-item' + (i === idx ? ' active' : '');
+      d.innerHTML = '<span class="hg-idx">' + (i + 1) + '</span><span class="hg-title">' + s.name + '</span>' + (s.vip ? '<span class="hg-tag">VIP</span>' : '');
+      d.addEventListener('click', function () { load(i, true); });
+      listEl.appendChild(d);
+    });
+  }
+  function updateActive() {
+    var items = listEl.children;
+    for (var i = 0; i < items.length; i++) items[i].classList.toggle('active', i === idx);
+  }
+  function load(i, autoplay) {
+    idx = (i + SONGS.length) % SONGS.length;
+    var s = SONGS[idx];
+    nowEl.textContent = s.name;
+    artistEl.textContent = s.artist;
+    audio.src = BASE + s.id + '.mp3';
+    updateActive();
+    prog.value = 0;
+    timeEl.textContent = '0:00';
+    if (autoplay) play();
+  }
+  function play() {
+    var p = audio.play();
+    if (p && p.then) {
+      p.then(function () { setPlaying(true); }).catch(function () { setPlaying(false); armUnlock(); });
+    }
+  }
+  function pause() { audio.pause(); setPlaying(false); }
+  function armUnlock() {
+    if (unlocking) return;
+    unlocking = true;
+    var unlock = function () {
+      document.removeEventListener('pointerdown', unlock, true);
+      document.removeEventListener('keydown', unlock, true);
+      document.removeEventListener('touchstart', unlock, true);
+      unlocking = false;
+      if (!playing) play();
+    };
+    document.addEventListener('pointerdown', unlock, true);
+    document.addEventListener('keydown', unlock, true);
+    document.addEventListener('touchstart', unlock, true);
+  }
+
+  audio.addEventListener('play', function () { setPlaying(true); });
+  audio.addEventListener('pause', function () { setPlaying(false); });
+  audio.addEventListener('ended', function () { load(idx + 1, true); });
+  audio.addEventListener('error', function () {
+    if (SONGS[idx] && SONGS[idx].vip) load(idx + 1, true);
+  });
+  audio.addEventListener('timeupdate', function () {
+    if (audio.duration) {
+      prog.value = Math.round(audio.currentTime / audio.duration * 1000);
+      timeEl.textContent = fmt(audio.currentTime);
+    }
+  });
+  prog.addEventListener('input', function () {
+    if (audio.duration) audio.currentTime = prog.value / 1000 * audio.duration;
+  });
+
+  playBtn.addEventListener('click', function () { if (playing) pause(); else play(); });
+  prevBtn.addEventListener('click', function () { load(idx - 1, true); });
+  nextBtn.addEventListener('click', function () { load(idx + 1, true); });
+  btn.addEventListener('click', function () { box.classList.toggle('open'); });
+  document.addEventListener('click', function (e) {
+    if (box.classList.contains('open') && !box.contains(e.target)) box.classList.remove('open');
+  });
+
+  renderList();
+  load(0, false);
+  play();
+})();
+</script>
+<canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      false
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
