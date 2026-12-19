@@ -1,0 +1,168 @@
+/* =========================================================
+   日系清新主题 · 覆盖层
+   配色：雾蓝 #7bb7c4 / 若草绿 #a9d6c5 / 晨雾底 #f6fbf9
+   ========================================================= */
+
+:root {
+  --fresh-main: #7bb7c4;
+  --fresh-main-deep: #5f9fae;
+  --fresh-mint: #a9d6c5;
+  --fresh-bg: #f6fbf9;
+  --fresh-text: #3f5459;
+  --fresh-sub: #8aa0a6;
+  --fresh-border: #e6f2ef;
+}
+
+/* 页面底色：很淡的晨雾渐变 */
+body {
+  background: linear-gradient(180deg, #edf8f4 0%, #f6fbf9 340px) no-repeat fixed !important;
+  color: var(--fresh-text);
+  font-family: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+}
+
+/* ---------- 卡片：圆角 + 细边 + 柔和阴影 ---------- */
+#recent-posts .recent-post-item,
+#aside-content .card-widget {
+  background: #ffffff;
+  border: 1px solid var(--fresh-border);
+  border-radius: 16px !important;
+  box-shadow: 0 8px 22px rgba(123, 183, 196, .10);
+}
+
+#recent-posts .recent-post-item {
+  overflow: hidden;
+  transition: transform .28s ease, box-shadow .28s ease;
+}
+
+#recent-posts .recent-post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(123, 183, 196, .18);
+}
+
+#recent-posts .recent-post-item .post_cover,
+#recent-posts .recent-post-item .post_cover img {
+  border-radius: 15px 15px 0 0 !important;
+}
+
+/* 侧边栏卡片标题 */
+.card-widget .item-headline {
+  color: #2f454a;
+  font-weight: 600;
+}
+
+.card-widget .item-headline i {
+  color: var(--fresh-main);
+}
+
+/* ---------- 正文排版 ---------- */
+#article-container {
+  font-size: 16.5px;
+  line-height: 2;
+  color: var(--fresh-text);
+}
+
+#article-container p {
+  margin-bottom: 1.15em;
+}
+
+#article-container img {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(63, 84, 89, .10);
+}
+
+#article-container blockquote {
+  border-left: 4px solid var(--fresh-mint);
+  background: #f0f9f6;
+  border-radius: 0 12px 12px 0;
+  color: #5c7279;
+}
+
+#article-container a {
+  color: var(--fresh-main-deep);
+  border-bottom: 1px dashed rgba(123, 183, 196, .55);
+}
+
+#article-container a:hover {
+  color: #4a8c99;
+  border-bottom-style: solid;
+}
+
+/* ---------- 页脚：浅薄荷底，避免大块深色 ---------- */
+#footer {
+  background: linear-gradient(180deg, #e7f5ef 0%, #ddf0e9 100%) !important;
+}
+
+#footer,
+#footer * {
+  color: #6b8489 !important;
+}
+
+#footer a:hover {
+  color: #5f9fae !important;
+}
+
+/* ---------- 目录 ---------- */
+#card-toc .toc-link.active,
+#card-toc .toc-percentage {
+  color: var(--fresh-main-deep) !important;
+}
+
+/* ---------- 表单 ---------- */
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+/* ---------- 滚动条与选中 ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfe7e2;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b6ddd4;
+}
+
+::selection {
+  background: rgba(169, 214, 197, .55);
+  color: #2f454a;
+}
+
+/* ---------- 暗色模式 ---------- */
+html[data-theme='dark'] body {
+  background: #151b1d !important;
+  color: #c7d6d8;
+}
+
+html[data-theme='dark'] #recent-posts .recent-post-item,
+html[data-theme='dark'] #aside-content .card-widget {
+  background: #1b2427;
+  border-color: #263236;
+  box-shadow: none;
+}
+
+html[data-theme='dark'] #footer {
+  background: #172325 !important;
+}
+
+html[data-theme='dark'] #footer,
+html[data-theme='dark'] #footer * {
+  color: #9fb3b6 !important;
+}
+
+html[data-theme='dark'] .card-widget .item-headline {
+  color: #d7e4e6;
+}
+
+html[data-theme='dark'] #article-container {
+  color: #c7d6d8;
+}
+
+html[data-theme='dark'] #article-container blockquote {
+  background: #1e2a2d;
+  color: #a9bfc3;
+}

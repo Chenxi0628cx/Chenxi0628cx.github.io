@@ -1,0 +1,243 @@
+/* =========================================================
+   相册页
+   ========================================================= */
+
+#album {
+  max-width: 100%;
+}
+
+.alb-head {
+  text-align: center;
+  margin: 0 0 26px;
+}
+
+.alb-head .alb-desc {
+  font-family: "LXGW WenKai", sans-serif;
+  font-size: 15px;
+  color: #8a8178;
+  letter-spacing: .06em;
+}
+
+.alb-head .alb-line {
+  width: 42px;
+  height: 1px;
+  margin: 14px auto 0;
+  background: #ddd2bd;
+}
+
+/* ---------- 瀑布流 ---------- */
+.alb-grid {
+  column-count: 3;
+  column-gap: 14px;
+}
+
+.alb-item {
+  display: block;
+  position: relative;
+  break-inside: avoid;
+  margin: 0 0 14px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #e8e2d6;
+  background: #fffdf8;
+  cursor: zoom-in;
+  box-shadow: 0 2px 10px rgba(90, 75, 55, .05);
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+
+.alb-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(90, 75, 55, .13);
+}
+
+.alb-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transition: transform .5s ease;
+}
+
+.alb-item:hover img {
+  transform: scale(1.03);
+}
+
+.alb-item .alb-cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 22px 12px 9px;
+  font-family: "LXGW WenKai", sans-serif;
+  font-size: 12.5px;
+  color: #fff;
+  letter-spacing: .04em;
+  background: linear-gradient(to top, rgba(30, 26, 22, .55), rgba(30, 26, 22, 0));
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+
+.alb-item:hover .alb-cap {
+  opacity: 1;
+}
+
+/* ---------- 空状态 / 加载 ---------- */
+.alb-empty {
+  text-align: center;
+  padding: 60px 20px;
+  border: 1px dashed #ddd2bd;
+  border-radius: 4px;
+  color: #9b9288;
+  font-family: "LXGW WenKai", sans-serif;
+  font-size: 14.5px;
+  line-height: 2.1;
+}
+
+.alb-empty code {
+  background: #f4eee2;
+  color: #96604f;
+  border-radius: 3px;
+  padding: 1px 5px;
+}
+
+/* ---------- 灯箱 ---------- */
+#album-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(24, 21, 18, .94);
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+
+#album-lightbox.open {
+  display: flex;
+  opacity: 1;
+}
+
+#album-lightbox .alb-img {
+  max-width: 88vw;
+  max-height: 82vh;
+  border-radius: 3px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .5);
+  object-fit: contain;
+}
+
+#album-lightbox .alb-cap {
+  position: absolute;
+  bottom: 26px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: "LXGW WenKai", sans-serif;
+  font-size: 13px;
+  color: #cfc6b8;
+  letter-spacing: .08em;
+}
+
+#album-lightbox .alb-close {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: none;
+  color: #e8e2d6;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: .7;
+}
+
+#album-lightbox .alb-close:hover {
+  opacity: 1;
+}
+
+#album-lightbox .alb-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .1);
+  color: #f0e9dd;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+#album-lightbox .alb-nav:hover {
+  background: rgba(255, 255, 255, .22);
+}
+
+#album-lightbox .alb-prev {
+  left: 22px;
+}
+
+#album-lightbox .alb-next {
+  right: 22px;
+}
+
+body.alb-lock {
+  overflow: hidden;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1023px) {
+  .alb-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 567px) {
+  .alb-grid {
+    column-count: 2;
+    column-gap: 10px;
+  }
+
+  .alb-item {
+    margin-bottom: 10px;
+  }
+
+  #album-lightbox .alb-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  #album-lightbox .alb-prev {
+    left: 8px;
+  }
+
+  #album-lightbox .alb-next {
+    right: 8px;
+  }
+
+  #album-lightbox .alb-img {
+    max-width: 94vw;
+  }
+}
+
+/* ---------- 暗色 ---------- */
+html[data-theme='dark'] .alb-item {
+  background: #24211d;
+  border-color: #35302a;
+  box-shadow: none;
+}
+
+html[data-theme='dark'] .alb-empty {
+  border-color: #3a342c;
+  color: #8f887e;
+}
+
+html[data-theme='dark'] .alb-head .alb-desc {
+  color: #8f887e;
+}

@@ -1,10 +1,10 @@
-/* 仅在首页横幅显示简笔画，body 白底不晕 */
-body { background: #fff !important; }
+/* 米白纸底，配合首页简笔画 */
+body { background: #faf8f3 !important; }
 
-/* 首页横幅：白纸底 + 简笔画 */
+/* 首页横幅：宣纸底 + 简笔画 */
 #page-header.full_page {
-  background-image: none !important;
-  background-color: #fff;
+  background-image: linear-gradient(180deg, #f4eee1 0%, #faf8f3 65%, #faf8f3 100%) !important;
+  background-color: transparent;
   overflow: hidden;
 }
 
@@ -21,15 +21,26 @@ body { background: #fff !important; }
   pointer-events: none;
 }
 
-/* 浅底深字 */
-#page-header.full_page #site-title { color: #161616; text-shadow: none; }
-#page-header.full_page #site-subtitle { color: #555; text-shadow: none; }
-#page-header.full_page:not(.nav-fixed) .nav-site-title { color: #161616; }
-#page-header.full_page #scroll-down i { color: #161616; }
+/* 浅底墨字 */
+#page-header.full_page #site-title {
+  color: #2b2b28;
+  text-shadow: none;
+  font-family: "EB Garamond", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  font-size: 3.4em;
+  letter-spacing: .18em;
+  text-indent: .18em;
+}
+#page-header.full_page #site-subtitle { color: #7a736a; text-shadow: none; letter-spacing: .08em; }
+#page-header.full_page:not(.nav-fixed) .nav-site-title { color: #2b2b28; }
+#page-header.full_page #scroll-down i { color: #b0705f; }
+#page-header.full_page::after { opacity: .88; }
 
 /* 暗色模式 */
-html[data-theme='dark'] body { background: #121212 !important; }
-html[data-theme='dark'] #page-header.full_page { background-color: #121212; }
+html[data-theme='dark'] body { background: #1c1a17 !important; }
+html[data-theme='dark'] #page-header.full_page {
+  background-image: linear-gradient(180deg, #211e1a 0%, #1c1a17 100%) !important;
+  background-color: transparent;
+}
 html[data-theme='dark'] #page-header.full_page::after { filter: invert(1) brightness(0.92); }
 html[data-theme='dark'] #page-header.full_page #site-title,
 html[data-theme='dark'] #page-header.full_page:not(.nav-fixed) .nav-site-title { color: #f2f2f2; }

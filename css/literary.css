@@ -1,0 +1,254 @@
+/* =========================================================
+   手绘文艺主题 · 覆盖层
+   米白纸底 #faf8f3 / 墨色 #2b2b28 / 朱砂红 #a63f3f
+   正文：霞鹜文楷；标题：思源宋体；西文：EB Garamond
+   ========================================================= */
+
+:root {
+  --paper: #faf8f3;
+  --paper-card: #fffdf8;
+  --paper-deep: #f1ece1;
+  --ink: #2b2b28;
+  --ink-soft: #55504a;
+  --ink-faint: #8a8178;
+  --cinnabar: #b0705f;
+  --cinnabar-deep: #96604f;
+  --line: #e8e2d6;
+  --serif: "EB Garamond", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+  --hand: "LXGW WenKai", "EB Garamond", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* ---------- 纸底与墨色 ---------- */
+body {
+  background: var(--paper) !important;
+  color: var(--ink-soft);
+  font-family: var(--hand);
+  font-size: 16px;
+  line-height: 1.95;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- 标题统一用宋体 ---------- */
+#site-title,
+.nav-site-title,
+#post-info .post-title,
+#page .page-title,
+#recent-posts .article-title,
+.card-widget .item-headline,
+#article-container h1,
+#article-container h2,
+#article-container h3,
+#article-container h4,
+#footer .footer-flex-title {
+  font-family: var(--serif);
+  color: var(--ink);
+  letter-spacing: .03em;
+}
+
+/* ---------- 卡片：纸感、细边、小圆角 ---------- */
+#recent-posts .recent-post-item,
+#aside-content .card-widget {
+  background: var(--paper-card);
+  border: 1px solid var(--line);
+  border-radius: 6px !important;
+  box-shadow: 0 2px 12px rgba(90, 75, 55, .06);
+}
+
+#recent-posts .recent-post-item {
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#recent-posts .recent-post-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(90, 75, 55, .12);
+}
+
+/* 卡片里的文章标题带一点朱砂 */
+#recent-posts .article-title:hover {
+  color: var(--cinnabar) !important;
+}
+
+/* 封面：悬停轻微放大 */
+#recent-posts .post_cover {
+  overflow: hidden;
+}
+
+#recent-posts .post_cover img {
+  transition: transform .7s ease;
+}
+
+#recent-posts .recent-post-item:hover .post_cover img {
+  transform: scale(1.04);
+}
+
+/* ---------- 正文 ---------- */
+#article-container {
+  font-family: var(--hand);
+  font-size: 16.5px;
+  line-height: 2.05;
+  color: var(--ink-soft);
+}
+
+#article-container p {
+  margin-bottom: 1.2em;
+}
+
+#article-container a {
+  color: var(--cinnabar);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(176, 112, 95, .30);
+  padding-bottom: 1px;
+}
+
+#article-container a:hover {
+  color: var(--cinnabar-deep);
+  border-bottom-color: var(--cinnabar-deep);
+}
+
+#article-container img {
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 16px rgba(90, 75, 55, .08);
+}
+
+#article-container blockquote {
+  border-left: 3px solid var(--cinnabar);
+  background: #f6f1e7;
+  color: #6d635a;
+  border-radius: 0 4px 4px 0;
+  font-style: normal;
+}
+
+#article-container hr {
+  border-top: 1px dashed var(--line);
+}
+
+/* 行内代码 */
+#article-container code {
+  background: #f4eee2;
+  color: var(--cinnabar-deep);
+  border-radius: 3px;
+}
+
+/* ---------- 侧边栏 ---------- */
+.card-widget .item-headline i {
+  color: var(--cinnabar);
+}
+
+#aside-content .card-widget {
+  padding: 18px 20px;
+}
+
+/* ---------- 目录 ---------- */
+#card-toc .toc-link.active,
+#card-toc .toc-percentage {
+  color: var(--cinnabar) !important;
+}
+
+/* ---------- 页脚：米色，不用深色块 ---------- */
+#footer {
+  background: var(--paper-deep) !important;
+}
+
+#footer,
+#footer * {
+  color: var(--ink-faint) !important;
+}
+
+#footer a:hover {
+  color: var(--cinnabar) !important;
+}
+
+/* ---------- 表单 ---------- */
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+/* ---------- 滚动条与选中 ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ddd2bd;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbbfa6;
+}
+
+::selection {
+  background: rgba(176, 112, 95, .15);
+  color: var(--ink);
+}
+
+/* ---------- 评论 ---------- */
+#post-comment {
+  margin-top: 34px;
+}
+
+#post-comment .comment-head {
+  font-family: var(--serif);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.utterances {
+  max-width: 100% !important;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  padding: 6px;
+}
+
+html[data-theme='dark'] .utterances {
+  border-color: #35302a;
+  background: #24211d;
+}
+
+/* ---------- 暗色：暖墨 ---------- */
+html[data-theme='dark'] body {
+  background: #1c1a17 !important;
+  color: #cfc6b8;
+}
+
+html[data-theme='dark'] #recent-posts .recent-post-item,
+html[data-theme='dark'] #aside-content .card-widget {
+  background: #24211d;
+  border-color: #35302a;
+  box-shadow: none;
+}
+
+html[data-theme='dark'] #site-title,
+html[data-theme='dark'] #post-info .post-title,
+html[data-theme='dark'] #recent-posts .article-title,
+html[data-theme='dark'] .card-widget .item-headline,
+html[data-theme='dark'] #article-container h1,
+html[data-theme='dark'] #article-container h2,
+html[data-theme='dark'] #article-container h3 {
+  color: #ece4d6;
+}
+
+html[data-theme='dark'] #article-container {
+  color: #cfc6b8;
+}
+
+html[data-theme='dark'] #article-container a {
+  color: #d08a7a;
+}
+
+html[data-theme='dark'] #article-container blockquote {
+  background: #2a251f;
+  color: #b3a898;
+}
+
+html[data-theme='dark'] #article-container code {
+  background: #2e2822;
+}
+
+html[data-theme='dark'] #footer {
+  background: #211e1a !important;
+}

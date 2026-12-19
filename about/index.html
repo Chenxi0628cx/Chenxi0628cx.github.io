@@ -1,0 +1,507 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>关于 | XI</title><meta name="author" content="XI"><meta name="copyright" content="XI"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="XI   喜欢拍照，也喜欢写字。           这里存两样东西：一些没处安放的文字，和那些被光线记住的瞬间。     写得慢，拍得也慢，但都是真的。           如果某一篇让你想起点什么，那这个博客就算没白开。         摄影 · 随笔 · 记录      .about-wrap {     text-align: center;     padding: 18px">
+<meta property="og:type" content="website">
+<meta property="og:title" content="关于">
+<meta property="og:url" content="https://chenxi0628cx.github.io/about/index.html">
+<meta property="og:site_name" content="XI">
+<meta property="og:description" content="XI   喜欢拍照，也喜欢写字。           这里存两样东西：一些没处安放的文字，和那些被光线记住的瞬间。     写得慢，拍得也慢，但都是真的。           如果某一篇让你想起点什么，那这个博客就算没白开。         摄影 · 随笔 · 记录      .about-wrap {     text-align: center;     padding: 18px">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://chenxi0628cx.github.io/img/avatar.jpg">
+<meta property="article:published_time" content="2026-12-19T02:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-19T10:39:15.385Z">
+<meta property="article:author" content="XI">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://chenxi0628cx.github.io/img/avatar.jpg"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://chenxi0628cx.github.io/about/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '关于',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'page'
+}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1/style.css"><link rel="stylesheet" href="https://fonts.loli.net/css2?family=EB+Garamond:wght@400;500&family=Noto+Serif+SC:wght@400;600&display=swap"><link rel="stylesheet" href="/css/banner.css"><link rel="stylesheet" href="/css/literary.css?v=2"><link rel="stylesheet" href="/css/album.css?v=1"><style>
+#hg-music { position: fixed; left: 20px; bottom: 24px; z-index: 1001; }
+#hg-music-toggle { width: 52px; height: 52px; border: none; border-radius: 50%; background: #b0705f; color: #fff; font-size: 20px; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .18); transition: transform .25s, background .25s; }
+#hg-music-toggle:hover { transform: scale(1.06); background: #96604f; }
+#hg-music-toggle i { display: inline-block; animation: hg-music-spin 6s linear infinite; }
+@keyframes hg-music-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { #hg-music-toggle i { animation: none; } }
+#hg-music-panel { display: none; position: absolute; left: 0; bottom: 64px; width: 340px; height: 480px; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 28px rgba(0, 0, 0, .22); flex-direction: column; }
+#hg-music.open #hg-music-panel { display: flex; }
+.hg-mp-head { padding: 14px 16px 10px; border-bottom: 1px solid #f2f2f2; }
+.hg-mp-now { font-size: 15px; font-weight: 600; color: #222; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hg-mp-artist { font-size: 12px; color: #999; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hg-mp-bar { display: flex; align-items: center; gap: 10px; padding: 10px 16px 8px; border-bottom: 1px solid #f2f2f2; }
+.hg-mp-bar button { background: none; border: none; color: #555; font-size: 16px; cursor: pointer; padding: 4px; line-height: 1; }
+.hg-mp-bar button:hover { color: #b0705f; }
+#hg-mp-play { font-size: 20px !important; color: #b0705f !important; }
+#hg-mp-progress { flex: 1; min-width: 0; -webkit-appearance: none; appearance: none; height: 4px; border-radius: 2px; background: #e6e6e6; outline: none; cursor: pointer; }
+#hg-mp-progress::-webkit-slider-thumb { -webkit-appearance: none; width: 11px; height: 11px; border-radius: 50%; background: #b0705f; }
+.hg-mp-time { font-size: 11px; color: #aaa; min-width: 34px; text-align: center; }
+.hg-mp-list { flex: 1; overflow-y: auto; padding: 4px 0 8px; }
+.hg-mp-item { display: flex; align-items: center; padding: 8px 16px; font-size: 13px; color: #444; cursor: pointer; }
+.hg-mp-item:hover { background: #f7f2ea; }
+.hg-mp-item.active { color: #b0705f; font-weight: 600; background: #faf0ec; }
+.hg-idx { width: 24px; color: #bbb; font-size: 12px; flex-shrink: 0; }
+.hg-mp-item.active .hg-idx { color: #b0705f; }
+.hg-title { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hg-tag { font-size: 10px; color: #fff; background: #f5a623; border-radius: 4px; padding: 1px 4px; margin-left: 6px; flex-shrink: 0; }
+@media (max-width: 768px) { #hg-music { left: 12px; bottom: 16px; } #hg-music-panel { width: 300px; } }
+</style>
+<meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-list"></i><span> 文章</span></a></div><div class="menus_item"><a class="site-page" href="/photos/"><i class="fa-fw fas fa-camera-retro"></i><span> 相册</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div></div></div><div class="page type-page" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">XI</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-list"></i><span> 文章</span></a></div><div class="menus_item"><a class="site-page" href="/photos/"><i class="fa-fw fas fa-camera-retro"></i><span> 相册</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><h1 class="title-seo">关于</h1></header><main class="layout" id="content-inner"><div id="page"><div class="page-title">关于</div><div class="container" id="article-container"><div class="about-wrap">
+  <img class="about-avatar" src="/img/avatar.jpg" alt="avatar">
+  <h2 class="about-name">XI</h2>
+  <p class="about-desc">喜欢拍照，也喜欢写字。</p>
+  <div class="about-line"></div>
+  <p class="about-text">
+    这里存两样东西：一些没处安放的文字，和那些被光线记住的瞬间。
+    写得慢，拍得也慢，但都是真的。
+  </p>
+  <p class="about-text">
+    如果某一篇让你想起点什么，那这个博客就算没白开。
+  </p>
+  <div class="about-line"></div>
+  <p class="about-meta">摄影 · 随笔 · 记录</p>
+</div>
+
+<style>
+  .about-wrap {
+    text-align: center;
+    padding: 18px 0 8px;
+  }
+
+  .about-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #e8e2d6;
+    padding: 4px;
+    background: #fffdf8;
+    box-shadow: 0 4px 16px rgba(90, 75, 55, .08);
+    margin: 0 auto 14px !important;
+  }
+
+  .about-name {
+    font-family: "EB Garamond", "Noto Serif SC", serif;
+    font-size: 26px;
+    letter-spacing: .16em;
+    text-indent: .16em;
+    color: #2b2b28;
+    margin: 0 0 8px !important;
+    border: none !important;
+  }
+
+  .about-desc {
+    font-family: "LXGW WenKai", sans-serif;
+    color: #8a8178;
+    font-size: 14.5px;
+    letter-spacing: .06em;
+  }
+
+  .about-line {
+    width: 40px;
+    height: 1px;
+    background: #ddd2bd;
+    margin: 22px auto;
+  }
+
+  .about-text {
+    font-family: "LXGW WenKai", sans-serif;
+    font-size: 16px;
+    line-height: 2.1;
+    color: #55504a;
+    max-width: 560px;
+    margin: 0 auto 14px !important;
+  }
+
+  .about-meta {
+    font-family: "LXGW WenKai", sans-serif;
+    font-size: 13px;
+    color: #a09689;
+    letter-spacing: .2em;
+  }
+
+  html[data-theme='dark'] .about-name { color: #ece4d6; }
+  html[data-theme='dark'] .about-text { color: #cfc6b8; }
+  html[data-theme='dark'] .about-avatar { background: #24211d; border-color: #35302a; }
+</style>
+</div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">XI</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">3</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">Welcome everyone！欢迎来到我的个人博客💐</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/11/29/my-junior-high-school/" title="我的初中"><img src="/img/lvshu.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="我的初中"/></a><div class="content"><a class="title" href="/2026/11/29/my-junior-high-school/" title="我的初中">我的初中</a><time datetime="2026-11-29T14:50:00.000Z" title="发表于 2026-11-29 22:50:00">2026-11-29</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/11/10/memory-and-impression/" title="记忆与印象"><img src="/img/hua.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="记忆与印象"/></a><div class="content"><a class="title" href="/2026/11/10/memory-and-impression/" title="记忆与印象">记忆与印象</a><time datetime="2026-11-10T13:00:00.000Z" title="发表于 2026-11-10 21:00:00">2026-11-10</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/11/10/hello-world/" title="Hello World 第一篇博客"><img src="/img/prince-ref.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Hello World 第一篇博客"/></a><div class="content"><a class="title" href="/2026/11/10/hello-world/" title="Hello World 第一篇博客">Hello World 第一篇博客</a><time datetime="2026-11-09T16:00:00.000Z" title="发表于 2026-11-10 00:00:00">2026-11-10</time></div></div></div></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/%E5%BC%80%E7%AF%87/" style="font-size: 1.1em; color: #999">开篇</a> <a href="/tags/%E9%9A%8F%E7%AC%94/" style="font-size: 1.5em; color: #99a9bf">随笔</a> <a href="/tags/%E5%BB%BA%E7%AB%99%E8%AE%B0%E5%BD%95/" style="font-size: 1.1em; color: #999">建站记录</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline"><i class="fas fa-archive"></i><span>归档</span></div>
+  
+    <ul class="card-archive-list">
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/11/">
+            <span class="card-archive-list-date">
+              十一月 2026
+            </span>
+            <span class="card-archive-list-count">3</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">3</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">7923</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-12-19T13:47:40.924Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By XI</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.2</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.2"></script><script src="/js/main.js?v=5.7.2"></script><div class="js-pjax"></div><script src="/js/album.js" defer></script><div id="hg-music">
+  <div id="hg-music-panel">
+    <div class="hg-mp-head">
+      <div class="hg-mp-now" id="hg-mp-now">Merry Christmas Mr. Lawrence</div>
+      <div class="hg-mp-artist" id="hg-mp-artist">坂本龍一</div>
+    </div>
+    <div class="hg-mp-bar">
+      <button id="hg-mp-prev" type="button" title="上一首"><i class="fas fa-backward"></i></button>
+      <button id="hg-mp-play" type="button" title="播放/暂停"><i class="fas fa-play"></i></button>
+      <button id="hg-mp-next" type="button" title="下一首"><i class="fas fa-forward"></i></button>
+      <input id="hg-mp-progress" type="range" min="0" max="1000" value="0">
+      <span class="hg-mp-time" id="hg-mp-time">0:00</span>
+    </div>
+    <div class="hg-mp-list" id="hg-mp-list"></div>
+  </div>
+  <button id="hg-music-toggle" type="button" title="播放音乐" aria-label="播放音乐">
+    <i class="fas fa-music"></i>
+  </button>
+  <audio id="hg-audio" preload="none"></audio>
+</div>
+<script>
+(function () {
+  var SONGS = [
+    { id: 4899152,    name: 'Merry Christmas Mr. Lawrence', artist: '坂本龍一' },
+    { id: 1922888354, name: '苦茶子', artist: 'Starling8' },
+    { id: 2125790119, name: '黄昏之时（钢琴曲）', artist: 'SER' },
+    { id: 1959009137, name: '未闻花名（钢琴曲纯音乐）', artist: 'nengcd' },
+    { id: 3448545613, name: 'LaLaLand（爱乐之城钢琴）', artist: '安苒ANRAN' },
+    { id: 2720589971, name: 'Running Up That Hill（氛围版）', artist: '路' },
+    { id: 139774,     name: 'The truth that you leave', artist: 'Pianoboy高至豪' },
+    { id: 1327620611, name: 'River Flows In You(纯钢琴)', artist: '愚人幽篁里' },
+    { id: 20110049,   name: 'River Flows In You', artist: 'Martin Ermen', vip: true },
+    { id: 2038191895, name: '诀别书', artist: '邓垚' }
+  ];
+  var BASE = 'https://music.163.com/song/media/outer/url?id=';
+  var box = document.getElementById('hg-music');
+  var btn = document.getElementById('hg-music-toggle');
+  var audio = document.getElementById('hg-audio');
+  var listEl = document.getElementById('hg-mp-list');
+  var nowEl = document.getElementById('hg-mp-now');
+  var artistEl = document.getElementById('hg-mp-artist');
+  var playBtn = document.getElementById('hg-mp-play');
+  var prevBtn = document.getElementById('hg-mp-prev');
+  var nextBtn = document.getElementById('hg-mp-next');
+  var prog = document.getElementById('hg-mp-progress');
+  var timeEl = document.getElementById('hg-mp-time');
+  if (!box || !btn || !audio || !listEl) return;
+
+  var idx = 0, playing = false, unlocking = false;
+
+  function fmt(s) {
+    if (!isFinite(s) || s < 0) s = 0;
+    var m = Math.floor(s / 60), x = Math.floor(s % 60);
+    return m + ':' + (x < 10 ? '0' : '') + x;
+  }
+  function setPlaying(v) {
+    playing = v;
+    playBtn.innerHTML = v ? '<i class="fas fa-pause"></i>' : '<i class="fas fa-play"></i>';
+  }
+  function renderList() {
+    listEl.innerHTML = '';
+    SONGS.forEach(function (s, i) {
+      var d = document.createElement('div');
+      d.className = 'hg-mp-item' + (i === idx ? ' active' : '');
+      d.innerHTML = '<span class="hg-idx">' + (i + 1) + '</span><span class="hg-title">' + s.name + '</span>' + (s.vip ? '<span class="hg-tag">VIP</span>' : '');
+      d.addEventListener('click', function () { load(i, true); });
+      listEl.appendChild(d);
+    });
+  }
+  function updateActive() {
+    var items = listEl.children;
+    for (var i = 0; i < items.length; i++) items[i].classList.toggle('active', i === idx);
+  }
+  function load(i, autoplay) {
+    idx = (i + SONGS.length) % SONGS.length;
+    var s = SONGS[idx];
+    nowEl.textContent = s.name;
+    artistEl.textContent = s.artist;
+    audio.src = BASE + s.id + '.mp3';
+    updateActive();
+    prog.value = 0;
+    timeEl.textContent = '0:00';
+    if (autoplay) play();
+  }
+  function play() {
+    var p = audio.play();
+    if (p && p.then) {
+      p.then(function () { setPlaying(true); }).catch(function () { setPlaying(false); armUnlock(); });
+    }
+  }
+  function pause() { audio.pause(); setPlaying(false); }
+  function armUnlock() {
+    if (unlocking) return;
+    unlocking = true;
+    var unlock = function () {
+      document.removeEventListener('pointerdown', unlock, true);
+      document.removeEventListener('keydown', unlock, true);
+      document.removeEventListener('touchstart', unlock, true);
+      unlocking = false;
+      if (!playing) play();
+    };
+    document.addEventListener('pointerdown', unlock, true);
+    document.addEventListener('keydown', unlock, true);
+    document.addEventListener('touchstart', unlock, true);
+  }
+
+  audio.addEventListener('play', function () { setPlaying(true); });
+  audio.addEventListener('pause', function () { setPlaying(false); });
+  audio.addEventListener('ended', function () { load(idx + 1, true); });
+  audio.addEventListener('error', function () {
+    if (SONGS[idx] && SONGS[idx].vip) load(idx + 1, true);
+  });
+  audio.addEventListener('timeupdate', function () {
+    if (audio.duration) {
+      prog.value = Math.round(audio.currentTime / audio.duration * 1000);
+      timeEl.textContent = fmt(audio.currentTime);
+    }
+  });
+  prog.addEventListener('input', function () {
+    if (audio.duration) audio.currentTime = prog.value / 1000 * audio.duration;
+  });
+
+  playBtn.addEventListener('click', function () { if (playing) pause(); else play(); });
+  prevBtn.addEventListener('click', function () { load(idx - 1, true); });
+  nextBtn.addEventListener('click', function () { load(idx + 1, true); });
+  btn.addEventListener('click', function () { box.classList.toggle('open'); });
+  document.addEventListener('click', function (e) {
+    if (box.classList.contains('open') && !box.contains(e.target)) box.classList.remove('open');
+  });
+
+  renderList();
+  load(0, false);
+  play();
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["meta[property=\"og:image\"]","meta[property=\"og:title\"]","meta[property=\"og:url\"]","meta[property=\"og:description\"]","link[rel=\"canonical\"]","head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      false
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
