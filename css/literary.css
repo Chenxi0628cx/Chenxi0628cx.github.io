@@ -1,19 +1,19 @@
 /* =========================================================
-   手绘文艺主题 · 覆盖层
-   米白纸底 #faf8f3 / 墨色 #2b2b28 / 朱砂红 #a63f3f
+   雾蓝文艺主题 · 覆盖层
+   冷白纸底 #f4f7fa / 墨蓝 #263038 / 雾蓝 #5b7c96
    正文：霞鹜文楷；标题：思源宋体；西文：EB Garamond
    ========================================================= */
 
 :root {
-  --paper: #faf8f3;
-  --paper-card: #fffdf8;
-  --paper-deep: #f1ece1;
-  --ink: #2b2b28;
-  --ink-soft: #55504a;
-  --ink-faint: #8a8178;
-  --cinnabar: #b0705f;
-  --cinnabar-deep: #96604f;
-  --line: #e8e2d6;
+  --paper: #f4f7fa;
+  --paper-card: #fdfefe;
+  --paper-deep: #eaf0f5;
+  --ink: #263038;
+  --ink-soft: #45525b;
+  --ink-faint: #7d8a94;
+  --cinnabar: #5b7c96;
+  --cinnabar-deep: #47637a;
+  --line: #e3eaf0;
   --serif: "EB Garamond", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
   --hand: "LXGW WenKai", "EB Garamond", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
@@ -51,7 +51,7 @@ body {
   background: var(--paper-card);
   border: 1px solid var(--line);
   border-radius: 6px !important;
-  box-shadow: 0 2px 12px rgba(90, 75, 55, .06);
+  box-shadow: 0 2px 12px rgba(45, 62, 75, .06);
 }
 
 #recent-posts .recent-post-item {
@@ -61,10 +61,10 @@ body {
 
 #recent-posts .recent-post-item:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 26px rgba(90, 75, 55, .12);
+  box-shadow: 0 10px 26px rgba(45, 62, 75, .12);
 }
 
-/* 卡片里的文章标题带一点朱砂 */
+/* 卡片里的文章标题带一点雾蓝 */
 #recent-posts .article-title:hover {
   color: var(--cinnabar) !important;
 }
@@ -97,7 +97,7 @@ body {
 #article-container a {
   color: var(--cinnabar);
   text-decoration: none;
-  border-bottom: 1px solid rgba(176, 112, 95, .30);
+  border-bottom: 1px solid rgba(91, 124, 150, .30);
   padding-bottom: 1px;
 }
 
@@ -109,13 +109,13 @@ body {
 #article-container img {
   border-radius: 4px;
   border: 1px solid var(--line);
-  box-shadow: 0 4px 16px rgba(90, 75, 55, .08);
+  box-shadow: 0 4px 16px rgba(45, 62, 75, .08);
 }
 
 #article-container blockquote {
   border-left: 3px solid var(--cinnabar);
-  background: #f6f1e7;
-  color: #6d635a;
+  background: #eef4f8;
+  color: #5c6a74;
   border-radius: 0 4px 4px 0;
   font-style: normal;
 }
@@ -126,7 +126,7 @@ body {
 
 /* 行内代码 */
 #article-container code {
-  background: #f4eee2;
+  background: #eaf1f6;
   color: var(--cinnabar-deep);
   border-radius: 3px;
 }
@@ -172,16 +172,16 @@ button, input, textarea, select {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #ddd2bd;
+  background: #cfdbe4;
   border-radius: 8px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #cbbfa6;
+  background: #b9c9d6;
 }
 
 ::selection {
-  background: rgba(176, 112, 95, .15);
+  background: rgba(91, 124, 150, .15);
   color: var(--ink);
 }
 
@@ -205,20 +205,20 @@ button, input, textarea, select {
 }
 
 html[data-theme='dark'] .utterances {
-  border-color: #35302a;
-  background: #24211d;
+  border-color: #2b333a;
+  background: #1e2429;
 }
 
 /* ---------- 暗色：暖墨 ---------- */
 html[data-theme='dark'] body {
-  background: #1c1a17 !important;
-  color: #cfc6b8;
+  background: #161a1d !important;
+  color: #aebac3;
 }
 
 html[data-theme='dark'] #recent-posts .recent-post-item,
 html[data-theme='dark'] #aside-content .card-widget {
-  background: #24211d;
-  border-color: #35302a;
+  background: #1e2429;
+  border-color: #2b333a;
   box-shadow: none;
 }
 
@@ -229,26 +229,26 @@ html[data-theme='dark'] .card-widget .item-headline,
 html[data-theme='dark'] #article-container h1,
 html[data-theme='dark'] #article-container h2,
 html[data-theme='dark'] #article-container h3 {
-  color: #ece4d6;
+  color: #dbe4ea;
 }
 
 html[data-theme='dark'] #article-container {
-  color: #cfc6b8;
+  color: #aebac3;
 }
 
 html[data-theme='dark'] #article-container a {
-  color: #d08a7a;
+  color: #8fb0c8;
 }
 
 html[data-theme='dark'] #article-container blockquote {
-  background: #2a251f;
-  color: #b3a898;
+  background: #20272c;
+  color: #97a4ae;
 }
 
 html[data-theme='dark'] #article-container code {
-  background: #2e2822;
+  background: #222a30;
 }
 
 html[data-theme='dark'] #footer {
-  background: #211e1a !important;
+  background: #1b2024 !important;
 }
